@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Herewide</title>
+<meta name="description" content="Herewide — one account, every role, everywhere. Your identity travels with you. Every business stays in control of its own service.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://herewide.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://herewide.com/">
+<meta property="og:title" content="Herewide">
+<meta property="og:description" content="One account. Every role. Everywhere.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1437">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 416'%3E%3Cpath fill='%235a7dff' d='M24 139 L147 63 L147 186 L120 201 L120 404 L22 342 Q12 336 12 324 L12 158 Q12 146 24 139 Z'/%3E%3Cpath fill='%2318c4ff' d='M247 9 L335 55 Q347 61 347 74 L347 264 Q347 276 336 282 L225 346 L225 231 L247 219 Z'/%3E%3Cpath fill='%238f5bff' d='M120 201 L147 186 L247 131 L247 219 L225 231 L120 291 Z'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#0b1437; --surface:#ffffff; --accent:#4338ff; --coral:#ff6a3d;
+    --soft:#f6f8fc; --ink-soft:#4f5b76; --line:#e5e9f2;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:var(--ink);
+    color:#eef1fa;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    position:relative;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;
+    background:
+      radial-gradient(900px 500px at 12% 8%, rgba(99,59,255,.30), transparent 62%),
+      radial-gradient(760px 460px at 88% 18%, rgba(24,196,255,.20), transparent 60%),
+      radial-gradient(700px 500px at 60% 100%, rgba(226,61,244,.12), transparent 65%);
+  }
+  main{
+    position:relative;flex:1;display:flex;align-items:center;justify-content:center;
+    padding:clamp(2rem,7vw,5rem) 1.5rem;
+  }
+  .wrap{width:100%;max-width:46rem;text-align:center}
+  .mark{width:clamp(66px,11vw,96px);height:auto;display:block;margin:0 auto 2rem}
+  h1{
+    font-size:clamp(2.9rem,10vw,5.25rem);
+    letter-spacing:-.035em;font-weight:680;line-height:1.02;
+    background:linear-gradient(96deg,#ffffff 18%,#bcd2ff 58%,#8ad9ff 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .tagline{
+    margin-top:1.15rem;
+    font-size:clamp(1.12rem,3.1vw,1.6rem);
+    font-weight:520;letter-spacing:-.012em;color:#dfe6fb;
+  }
+  .promise{
+    margin:1.75rem auto 0;max-width:34rem;
+    font-size:clamp(1rem,2.2vw,1.1rem);color:#9fadd0;
+  }
+  .rule{
+    width:64px;height:3px;border-radius:3px;margin:2.5rem auto;
+    background:linear-gradient(90deg,#8f5bff,#5a7dff,#18c4ff);
+  }
+  .status{
+    font-size:.96rem;color:#8e9cc2;margin-bottom:1.6rem;
+  }
+  .contact{
+    display:inline-flex;align-items:center;gap:.6rem;
+    padding:.85rem 1.6rem;border-radius:999px;
+    background:rgba(255,255,255,.055);
+    border:1px solid rgba(255,255,255,.14);
+    color:#ffffff;text-decoration:none;font-weight:560;font-size:1.02rem;
+    transition:background .18s ease,border-color .18s ease,transform .18s ease;
+  }
+  .contact:hover,.contact:focus-visible{
+    background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3);transform:translateY(-1px);
+  }
+  .contact:focus-visible{outline:2px solid #8ad9ff;outline-offset:3px}
+  .contact svg{width:17px;height:17px;flex:none}
+  footer{
+    position:relative;padding:2rem 1.5rem 2.5rem;text-align:center;
+    font-size:.84rem;color:#6d7ba0;
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .wrap>*{animation:rise .62s cubic-bezier(.22,.68,.36,1) both}
+    .wrap>*:nth-child(2){animation-delay:.07s}
+    .wrap>*:nth-child(3){animation-delay:.13s}
+    .wrap>*:nth-child(4){animation-delay:.19s}
+    .wrap>*:nth-child(5){animation-delay:.24s}
+    .wrap>*:nth-child(6){animation-delay:.29s}
+    .wrap>*:nth-child(7){animation-delay:.34s}
+    @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="wrap">
+    <svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 416" role="img" aria-label="Herewide">
+      <defs>
+        <linearGradient id="hw-left" x1="0.2" y1="0" x2="0.15" y2="1">
+          <stop offset="0" stop-color="#4c3bff"/><stop offset="0.45" stop-color="#6b2bf5"/><stop offset="1" stop-color="#e23df4"/>
+        </linearGradient>
+        <linearGradient id="hw-right" x1="0.8" y1="0" x2="0.6" y2="1">
+          <stop offset="0" stop-color="#00e8ff"/><stop offset="0.5" stop-color="#1fa2ff"/><stop offset="1" stop-color="#2648ff"/>
+        </linearGradient>
+        <linearGradient id="hw-bar" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0" stop-color="#8f5bff"/><stop offset="0.5" stop-color="#5a7dff"/><stop offset="1" stop-color="#18c4ff"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#hw-left)" d="M24 139 L147 63 L147 186 L120 201 L120 404 L22 342 Q12 336 12 324 L12 158 Q12 146 24 139 Z"/>
+      <path fill="url(#hw-right)" d="M247 9 L335 55 Q347 61 347 74 L347 264 Q347 276 336 282 L225 346 L225 231 L247 219 Z"/>
+      <path fill="url(#hw-bar)" d="M120 201 L147 186 L247 131 L247 219 L225 231 L120 291 Z"/>
+      <path fill="#ffffff" fill-opacity="0.10" d="M12 262 L147 186 L120 201 L120 291 L12 352 Z"/>
+    </svg>
+    <h1>Herewide</h1>
+    <p class="tagline">One account. Every role. Everywhere.</p>
+    <p class="promise">Your identity travels with you. Every business stays in control of its own service.</p>
+    <div class="rule"></div>
+    <p class="status">Herewide is in development. We are not open for sign-ups yet.</p>
+    <a class="contact" href="mailto:hello@herewide.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/>
+      </svg>
+      hello@herewide.com
+    </a>
+  </div>
+</main>
+<footer>&copy; 2026 Herewide</footer>
+</body>
+</html>
